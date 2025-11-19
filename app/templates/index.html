@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FastAPI do Zero</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Envie sua Mensagem</h1>
+
+        <!-- Mensagem de sucesso (Módulo 5) -->
+        {% if message %}
+        <div style="color: green; margin-bottom: 10px;">{{ message }}</div>
+        {% endif %}
+
+        <form action="/submit" method="post">
+            <input type="text" name="content" placeholder="Digite algo legal..." required>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</body>
+
+</html>
